@@ -1,0 +1,68 @@
+{
+    "prices": {
+        "item_cost": 15000000,
+        "ore_cost_low": 1300000,
+        "ore_cost_mid": 3900000,
+        "ore_cost_high": 3500000,
+        "bsb_unit_cost": 3700000
+    },
+    "bsb_quantity": {
+        "7": 1,
+        "8": 2,
+        "9": 4,
+        "10": 7,
+        "11": 11
+    },
+    "ore_cost_mapping": {
+        "4": "low",
+        "5": "low",
+        "6": "low",
+        "7": "mid",
+        "8": "mid",
+        "9": "mid",
+        "10": "high",
+        "11": "high"
+    },
+    "transitions": [
+        {
+            "level": 4,
+            "success_rate": 0.95,
+            "fail_type": "break"
+        },
+        {
+            "level": 5,
+            "success_rate": 0.80,
+            "fail_type": "break"
+        },
+        {
+            "level": 6,
+            "success_rate": 0.80,
+            "fail_type": "break"
+        },
+        {
+            "level": 7,
+            "success_rate": 0.60,
+            "fail_type": "downgrade"
+        },
+        {
+            "level": 8,
+            "success_rate": 0.50,
+            "fail_type": "downgrade"
+        },
+        {
+            "level": 9,
+            "success_rate": 0.35,
+            "fail_type": "downgrade"
+        },
+        {
+            "level": 10,
+            "success_rate": 0.20,
+            "fail_type": "downgrade"
+        },
+        {
+            "level": 11,
+            "success_rate": 0.20,
+            "fail_type": "downgrade"
+        }
+    ]
+}
